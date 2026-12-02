@@ -1,0 +1,1638 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101b35">
+
+  <title>NJIKE CRAFT TECH | Digital Solutions</title>
+
+  <meta name="description" content="NJIKE CRAFT TECH offers professional website development, website repair, graphic design, logo design and acrylic signage.">
+
+  <style>
+    :root {
+      --navy: #101b35;
+      --navy-light: #1b2b50;
+      --blue: #315efb;
+      --blue-dark: #2448d8;
+      --gold: #e6b85c;
+      --white: #ffffff;
+      --background: #f5f7fc;
+      --text: #17213a;
+      --muted: #6d7890;
+      --border: #e5e9f2;
+      --radius: 20px;
+      --shadow: 0 15px 45px rgba(16, 27, 53, 0.08);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 85px;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI",
+        Roboto, Arial, sans-serif;
+      background: var(--background);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button,
+    input,
+    select,
+    textarea {
+      font: inherit;
+    }
+
+    button,
+    a {
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .container {
+      width: min(1120px, 92%);
+      margin: auto;
+    }
+
+    .section {
+      padding: 85px 0;
+    }
+
+    .section-heading {
+      max-width: 650px;
+      margin: 0 auto 45px;
+      text-align: center;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      color: var(--blue);
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+
+    h2 {
+      font-size: clamp(28px, 5vw, 42px);
+      line-height: 1.2;
+      letter-spacing: -1px;
+      margin-bottom: 15px;
+    }
+
+    .section-heading p {
+      color: var(--muted);
+      font-size: 16px;
+    }
+
+    /* Navigation */
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .navbar {
+      min-height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      font-weight: 900;
+      font-size: 17px;
+      letter-spacing: -0.5px;
+    }
+
+    .brand-mark {
+      width: 42px;
+      height: 42px;
+      display: grid;
+      place-items: center;
+      border-radius: 13px;
+      background: var(--navy);
+      color: var(--gold);
+      font-size: 18px;
+      font-weight: 900;
+      box-shadow: 0 6px 18px rgba(16, 27, 53, 0.18);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 27px;
+      list-style: none;
+      font-size: 14px;
+      font-weight: 650;
+      color: #4d5870;
+    }
+
+    .nav-links a:hover {
+      color: var(--blue);
+    }
+
+    .nav-cta {
+      background: var(--blue);
+      color: white !important;
+      padding: 11px 18px;
+      border-radius: 10px;
+    }
+
+    .menu-toggle {
+      display: none;
+      border: 0;
+      background: var(--background);
+      width: 43px;
+      height: 43px;
+      border-radius: 12px;
+      font-size: 24px;
+      cursor: pointer;
+      color: var(--navy);
+    }
+
+    /* Hero */
+
+    .hero {
+      background:
+        radial-gradient(circle at 85% 15%, rgba(49, 94, 251, 0.22), transparent 30%),
+        linear-gradient(135deg, #101b35 0%, #17294f 60%, #203b76 100%);
+      color: white;
+      padding: 95px 0 85px;
+      overflow: hidden;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      align-items: center;
+      gap: 55px;
+    }
+
+    .hero .eyebrow {
+      color: var(--gold);
+    }
+
+    .hero h1 {
+      font-size: clamp(38px, 6vw, 66px);
+      line-height: 1.08;
+      letter-spacing: -2.5px;
+      margin-bottom: 24px;
+    }
+
+    .hero h1 span {
+      color: var(--gold);
+    }
+
+    .hero-text {
+      max-width: 570px;
+      color: #d3dced;
+      font-size: 17px;
+      margin-bottom: 30px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 13px;
+      margin-bottom: 30px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      padding: 14px 21px;
+      border: 0;
+      border-radius: 12px;
+      font-weight: 750;
+      font-size: 14px;
+      cursor: pointer;
+      transition: 0.2s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+    }
+
+    .btn-primary {
+      background: var(--blue);
+      color: white;
+      box-shadow: 0 8px 25px rgba(49, 94, 251, 0.28);
+    }
+
+    .btn-primary:hover {
+      background: var(--blue-dark);
+    }
+
+    .btn-light {
+      background: white;
+      color: var(--navy);
+    }
+
+    .btn-outline {
+      border: 1px solid #d8dfef;
+      color: var(--navy);
+      background: transparent;
+    }
+
+    .hero-note {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: #c4d0e5;
+      font-size: 13px;
+    }
+
+    .hero-note span {
+      color: var(--gold);
+      font-weight: 900;
+    }
+
+    .hero-visual {
+      position: relative;
+      min-height: 350px;
+      display: grid;
+      place-items: center;
+    }
+
+    .visual-card {
+      width: 100%;
+      max-width: 390px;
+      background: rgba(255, 255, 255, 0.09);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: 25px;
+      padding: 24px;
+      backdrop-filter: blur(15px);
+      box-shadow: 0 30px 80px rgba(0, 0, 0, 0.22);
+      transform: rotate(2deg);
+    }
+
+    .visual-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 22px;
+    }
+
+    .visual-dots {
+      display: flex;
+      gap: 6px;
+    }
+
+    .visual-dots i {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #8b9ab8;
+    }
+
+    .visual-label {
+      color: #d5deef;
+      font-size: 11px;
+      letter-spacing: 1px;
+      font-weight: 700;
+    }
+
+    .visual-logo {
+      display: grid;
+      place-items: center;
+      height: 170px;
+      border-radius: 18px;
+      background: linear-gradient(145deg, #f4f7ff, #dce6ff);
+      color: var(--navy);
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .visual-logo strong {
+      font-size: 35px;
+      letter-spacing: -2px;
+    }
+
+    .visual-logo small {
+      display: block;
+      color: #53627e;
+      font-size: 11px;
+      letter-spacing: 3px;
+      margin-top: 4px;
+    }
+
+    .visual-bottom {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      color: #d8e2f4;
+      font-size: 12px;
+    }
+
+    .visual-status {
+      color: #9fe5c0;
+      font-weight: 800;
+    }
+
+    /* Trust strip */
+
+    .trust-strip {
+      background: white;
+      border-bottom: 1px solid var(--border);
+      padding: 24px 0;
+    }
+
+    .trust-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      text-align: center;
+    }
+
+    .trust-item strong {
+      display: block;
+      color: var(--navy);
+      font-size: 15px;
+    }
+
+    .trust-item span {
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    /* Services */
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .service-card {
+      background: white;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 27px;
+      transition: 0.2s ease;
+    }
+
+    .service-card:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow);
+      border-color: #cbd6ff;
+    }
+
+    .service-icon {
+      width: 52px;
+      height: 52px;
+      display: grid;
+      place-items: center;
+      background: #edf1ff;
+      color: var(--blue);
+      border-radius: 15px;
+      font-size: 24px;
+      margin-bottom: 20px;
+    }
+
+    .service-card h3 {
+      font-size: 19px;
+      margin-bottom: 10px;
+    }
+
+    .service-card p {
+      color: var(--muted);
+      font-size: 14px;
+      margin-bottom: 18px;
+    }
+
+    .service-link {
+      color: var(--blue);
+      font-size: 13px;
+      font-weight: 800;
+    }
+
+    /* Portfolio */
+
+    .portfolio {
+      background: white;
+    }
+
+    .portfolio-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .project-card {
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      background: white;
+    }
+
+    .project-preview {
+      min-height: 185px;
+      padding: 20px;
+      display: grid;
+      place-items: center;
+      background: linear-gradient(135deg, #e9efff, #f7f9ff);
+    }
+
+    .project-preview.dark {
+      background: linear-gradient(135deg, #101b35, #315efb);
+    }
+
+    .project-preview.gold {
+      background: linear-gradient(135deg, #f9edcf, #e6b85c);
+    }
+
+    .preview-window {
+      width: 100%;
+      max-width: 240px;
+      padding: 15px;
+      background: white;
+      border-radius: 13px;
+      box-shadow: 0 12px 30px rgba(16, 27, 53, 0.12);
+    }
+
+    .preview-bar {
+      display: flex;
+      gap: 4px;
+      margin-bottom: 12px;
+    }
+
+    .preview-bar i {
+      width: 6px;
+      height: 6px;
+      background: #d6dceb;
+      border-radius: 50%;
+    }
+
+    .preview-line {
+      height: 7px;
+      border-radius: 5px;
+      background: #e9edf6;
+      margin: 8px 0;
+    }
+
+    .preview-line.short {
+      width: 55%;
+    }
+
+    .preview-block {
+      height: 55px;
+      border-radius: 8px;
+      background: #e8edff;
+      margin-top: 12px;
+    }
+
+    .project-content {
+      padding: 22px;
+    }
+
+    .project-content h3 {
+      font-size: 18px;
+      margin-bottom: 7px;
+    }
+
+    .project-content p {
+      color: var(--muted);
+      font-size: 13px;
+      margin-bottom: 15px;
+    }
+
+    .project-tag {
+      display: inline-block;
+      background: #f0f3fa;
+      color: #53617c;
+      border-radius: 7px;
+      padding: 5px 9px;
+      font-size: 10px;
+      font-weight: 800;
+      margin-bottom: 13px;
+    }
+
+    /* Packages */
+
+    .packages-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 22px;
+      max-width: 850px;
+      margin: auto;
+    }
+
+    .package-card {
+      background: white;
+      border: 1px solid var(--border);
+      border-radius: 23px;
+      padding: 30px;
+      position: relative;
+    }
+
+    .package-card.featured {
+      border: 2px solid var(--blue);
+      box-shadow: var(--shadow);
+    }
+
+    .package-badge {
+      display: inline-block;
+      background: #edf1ff;
+      color: var(--blue);
+      font-size: 11px;
+      font-weight: 850;
+      padding: 6px 10px;
+      border-radius: 7px;
+      margin-bottom: 16px;
+    }
+
+    .package-card h3 {
+      font-size: 21px;
+      margin-bottom: 8px;
+    }
+
+    .package-description {
+      color: var(--muted);
+      font-size: 13px;
+      min-height: 42px;
+      margin-bottom: 18px;
+    }
+
+    .price {
+      font-size: 35px;
+      font-weight: 900;
+      letter-spacing: -1.5px;
+      color: var(--navy);
+      margin-bottom: 20px;
+    }
+
+    .price small {
+      font-size: 12px;
+      color: var(--muted);
+      font-weight: 600;
+      letter-spacing: 0;
+    }
+
+    .package-list {
+      list-style: none;
+      margin-bottom: 25px;
+    }
+
+    .package-list li {
+      padding: 9px 0;
+      border-bottom: 1px solid #f0f2f7;
+      color: #536078;
+      font-size: 13px;
+    }
+
+    .package-list li::before {
+      content: "✓";
+      color: #1caa69;
+      font-weight: 900;
+      margin-right: 9px;
+    }
+
+    .package-card .btn {
+      width: 100%;
+    }
+
+    .package-note {
+      max-width: 700px;
+      margin: 25px auto 0;
+      text-align: center;
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    /* About */
+
+    .about {
+      background: white;
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      align-items: center;
+      gap: 55px;
+    }
+
+    .about-panel {
+      background: var(--navy);
+      color: white;
+      padding: 35px;
+      border-radius: 25px;
+      min-height: 300px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .about-panel .big-mark {
+      color: var(--gold);
+      font-size: 48px;
+      font-weight: 900;
+      line-height: 1;
+      margin-bottom: 20px;
+    }
+
+    .about-panel h3 {
+      font-size: 25px;
+      margin-bottom: 12px;
+    }
+
+    .about-panel p {
+      color: #cbd6e9;
+      font-size: 14px;
+    }
+
+    .about-text h2 {
+      margin-bottom: 18px;
+    }
+
+    .about-text p {
+      color: var(--muted);
+      margin-bottom: 18px;
+    }
+
+    .about-points {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+      margin-top: 24px;
+    }
+
+    .about-point {
+      background: #f5f7fc;
+      padding: 14px;
+      border-radius: 12px;
+      font-size: 13px;
+      font-weight: 750;
+    }
+
+    /* Contact */
+
+    .contact {
+      background: var(--navy);
+      color: white;
+    }
+
+    .contact .section-heading p {
+      color: #c4d0e5;
+    }
+
+    .contact .eyebrow {
+      color: var(--gold);
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 0.8fr 1.2fr;
+      gap: 35px;
+      align-items: start;
+    }
+
+    .contact-info h3 {
+      font-size: 23px;
+      margin-bottom: 15px;
+    }
+
+    .contact-info p {
+      color: #c4d0e5;
+      font-size: 14px;
+      margin-bottom: 25px;
+    }
+
+    .contact-detail {
+      padding: 15px 0;
+      border-bottom: 1px solid rgba(255,255,255,0.12);
+    }
+
+    .contact-detail small {
+      display: block;
+      color: #aebbd3;
+      font-size: 11px;
+      margin-bottom: 4px;
+    }
+
+    .contact-detail a {
+      font-size: 14px;
+      font-weight: 750;
+      color: white;
+      word-break: break-word;
+    }
+
+    .contact-form {
+      background: white;
+      color: var(--text);
+      border-radius: 22px;
+      padding: 28px;
+    }
+
+    .contact-form h3 {
+      font-size: 22px;
+      margin-bottom: 7px;
+    }
+
+    .form-intro {
+      color: var(--muted);
+      font-size: 13px;
+      margin-bottom: 22px;
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+
+    .form-group {
+      margin-bottom: 15px;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 12px;
+      font-weight: 800;
+      margin-bottom: 7px;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      border: 1px solid #dfe4ee;
+      background: #fbfcff;
+      border-radius: 10px;
+      padding: 13px;
+      outline: none;
+      color: var(--text);
+      font-size: 14px;
+    }
+
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      border-color: var(--blue);
+      box-shadow: 0 0 0 3px rgba(49, 94, 251, 0.1);
+    }
+
+    .form-group textarea {
+      resize: vertical;
+      min-height: 110px;
+    }
+
+    .contact-form .btn {
+      width: 100%;
+    }
+
+    .form-footnote {
+      color: var(--muted);
+      text-align: center;
+      font-size: 11px;
+      margin-top: 12px;
+    }
+
+    /* Footer */
+
+    footer {
+      background: #0b1429;
+      color: #c4d0e5;
+      padding: 25px 0;
+    }
+
+    .footer-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      font-size: 12px;
+    }
+
+    .footer-brand {
+      color: white;
+      font-weight: 850;
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 18px;
+    }
+
+    .footer-links a:hover {
+      color: var(--gold);
+    }
+
+    /* Floating WhatsApp */
+
+    .whatsapp-float {
+      position: fixed;
+      right: 18px;
+      bottom: 18px;
+      z-index: 900;
+      display: grid;
+      place-items: center;
+      width: 58px;
+      height: 58px;
+      border-radius: 50%;
+      background: #20c66a;
+      color: white;
+      font-size: 25px;
+      font-weight: 900;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+    }
+
+    /* Responsive */
+
+    @media (max-width: 850px) {
+      .hero-grid,
+      .about-grid,
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero {
+        padding: 75px 0;
+      }
+
+      .hero-visual {
+        min-height: 290px;
+      }
+
+      .visual-card {
+        max-width: 420px;
+      }
+
+      .services-grid,
+      .portfolio-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .about-grid {
+        gap: 30px;
+      }
+    }
+
+    @media (max-width: 650px) {
+      .section {
+        padding: 65px 0;
+      }
+
+      .navbar {
+        min-height: 68px;
+      }
+
+      .brand {
+        font-size: 14px;
+      }
+
+      .brand-mark {
+        width: 38px;
+        height: 38px;
+      }
+
+      .menu-toggle {
+        display: block;
+      }
+
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 68px;
+        left: 0;
+        right: 0;
+        background: white;
+        padding: 20px 5%;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        border-bottom: 1px solid var(--border);
+        box-shadow: 0 15px 25px rgba(16,27,53,0.08);
+      }
+
+      .nav-links.open {
+        display: flex;
+      }
+
+      .nav-links li a {
+        display: block;
+        padding: 13px 0;
+      }
+
+      .nav-links .nav-cta {
+        text-align: center;
+        margin-top: 10px;
+        padding: 12px;
+      }
+
+      .hero h1 {
+        letter-spacing: -1.5px;
+      }
+
+      .hero-text {
+        font-size: 15px;
+      }
+
+      .hero-actions {
+        flex-direction: column;
+      }
+
+      .hero-actions .btn {
+        width: 100%;
+      }
+
+      .trust-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+      }
+
+      .services-grid,
+      .portfolio-grid,
+      .packages-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .service-card {
+        padding: 23px;
+      }
+
+      .package-card {
+        padding: 25px;
+      }
+
+      .form-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+      }
+
+      .contact-form {
+        padding: 22px;
+      }
+
+      .about-points {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .footer-inner {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .footer-links {
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Navigation -->
+  <header>
+    <div class="container navbar">
+      <a href="#home" class="brand">
+        <span class="brand-mark">NC</span>
+        <span>NJIKE CRAFT TECH</span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle"
+        aria-label="Open navigation menu" aria-expanded="false">
+        ☰
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#packages">Packages</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact" class="nav-cta">Contact Us</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="container hero-grid">
+
+      <div>
+        <span class="eyebrow">Digital solutions for growing businesses</span>
+
+        <h1>
+          Build your brand.<br>
+          <span>Grow your business.</span>
+        </h1>
+
+        <p class="hero-text">
+          We help businesses look professional, reach more customers,
+          and grow online through modern websites, creative designs,
+          and reliable digital solutions.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#contact" class="btn btn-primary">
+            Get a Website
+          </a>
+
+          <a href="#portfolio" class="btn btn-light">
+            View Our Work
+          </a>
+        </div>
+
+        <div class="hero-note">
+          <span>✓</span>
+          Professional service • Mobile-friendly designs
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="visual-card">
+          <div class="visual-top">
+            <div class="visual-dots">
+              <i></i><i></i><i></i>
+            </div>
+            <span class="visual-label">YOUR DIGITAL BRAND</span>
+          </div>
+
+          <div class="visual-logo">
+            <div>
+              <strong>NJIKE</strong>
+              <small>CRAFT TECH</small>
+            </div>
+          </div>
+
+          <div class="visual-bottom">
+            <span>Web • Design • Branding</span>
+            <span class="visual-status">● Available</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Trust strip -->
+  <section class="trust-strip">
+    <div class="container trust-grid">
+      <div class="trust-item">
+        <strong>Business-Focused</strong>
+        <span>Solutions built around your goals</span>
+      </div>
+
+      <div class="trust-item">
+        <strong>Mobile-Friendly</strong>
+        <span>Designed for phones and computers</span>
+      </div>
+
+      <div class="trust-item">
+        <strong>Direct Communication</strong>
+        <span>Contact us easily through WhatsApp</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section class="section" id="services">
+    <div class="container">
+
+      <div class="section-heading">
+        <span class="eyebrow">What We Do</span>
+        <h2>Services to help your business stand out</h2>
+        <p>
+          From your first business website to a complete brand identity,
+          we provide practical digital and creative services.
+        </p>
+      </div>
+
+      <div class="services-grid">
+
+        <div class="service-card">
+          <div class="service-icon">⌘</div>
+          <h3>Website Development</h3>
+          <p>
+            Professional business websites, portfolio websites,
+            landing pages, and online stores.
+          </p>
+          <a href="#contact" class="service-link"
+            data-service="Website Development">
+            Request a website →
+          </a>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">⚙</div>
+          <h3>Website Repair</h3>
+          <p>
+            Help with websites that are offline, broken,
+            displaying errors, or needing updates.
+          </p>
+          <a href="#contact" class="service-link"
+            data-service="Website Repair">
+            Fix my website →
+          </a>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">✦</div>
+          <h3>Logo Design</h3>
+          <p>
+            Create a distinctive logo that gives your business
+            a professional and memorable identity.
+          </p>
+          <a href="#contact" class="service-link"
+            data-service="Logo Design">
+            Create my logo →
+          </a>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">▧</div>
+          <h3>Graphic Design</h3>
+          <p>
+            Promotional flyers, business cards, social media
+            graphics, and marketing materials.
+          </p>
+          <a href="#contact" class="service-link"
+            data-service="Graphic Design">
+            Request a design →
+          </a>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">▣</div>
+          <h3>Acrylic Signage</h3>
+          <p>
+            Professional signage designs to help your shop,
+            office, or brand make a strong impression.
+          </p>
+          <a href="#contact" class="service-link"
+            data-service="Acrylic Signage">
+            Ask about signage →
+          </a>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">↗</div>
+          <h3>Digital Consultation</h3>
+          <p>
+            Get guidance on improving your business presence
+            online and choosing the right website solution.
+          </p>
+          <a href="#contact" class="service-link"
+            data-service="Digital Consultation">
+            Discuss my business →
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfolio -->
+  <section class="section portfolio" id="portfolio">
+    <div class="container">
+
+      <div class="section-heading">
+        <span class="eyebrow">Selected Projects</span>
+        <h2>Work and website demonstrations</h2>
+        <p>
+          Explore examples of website layouts and digital experiences.
+          Some projects are portfolio demonstrations created to showcase
+          our development capabilities.
+        </p>
+      </div>
+
+      <div class="portfolio-grid">
+
+        <div class="project-card">
+          <div class="project-preview">
+            <div class="preview-window">
+              <div class="preview-bar"><i></i><i></i><i></i></div>
+              <div class="preview-line short"></div>
+              <div class="preview-line"></div>
+              <div class="preview-block"></div>
+            </div>
+          </div>
+
+          <div class="project-content">
+            <span class="project-tag">Fashion Website Demo</span>
+            <h3>Kuwait Fashion World</h3>
+            <p>
+              A fashion-focused website demonstration featuring
+              a modern brand presentation.
+            </p>
+            <a href="https://github.com/jonathanchinjike1-collab/Oluwakuwait-fashion-world-"
+              target="_blank" rel="noopener"
+              class="service-link">
+              View project on GitHub →
+            </a>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-preview dark">
+            <div class="preview-window">
+              <div class="preview-bar"><i></i><i></i><i></i></div>
+              <div class="preview-line short"></div>
+              <div class="preview-block"></div>
+              <div class="preview-line"></div>
+            </div>
+          </div>
+
+          <div class="project-content">
+            <span class="project-tag">Business Website Concept</span>
+            <h3>Business Website Design</h3>
+            <p>
+              A clean website concept for businesses that want
+              to showcase services and receive enquiries.
+            </p>
+            <a href="#contact" class="service-link"
+              data-service="Business Website">
+              Request a similar website →
+            </a>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-preview gold">
+            <div class="preview-window">
+              <div class="preview-bar"><i></i><i></i><i></i></div>
+              <div class="preview-line short"></div>
+              <div class="preview-line"></div>
+              <div class="preview-block"></div>
+            </div>
+          </div>
+
+          <div class="project-content">
+            <span class="project-tag">Branding Concept</span>
+            <h3>Creative Brand Identity</h3>
+            <p>
+              A visual concept showing how colors, typography,
+              and design can create a consistent brand.
+            </p>
+            <a href="#contact" class="service-link"
+              data-service="Brand Identity Design">
+              Request a brand design →
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Packages -->
+  <section class="section" id="packages">
+    <div class="container">
+
+      <div class="section-heading">
+        <span class="eyebrow">Website Packages</span>
+        <h2>Choose a website for your business</h2>
+        <p>
+          Clear starting prices for businesses looking to establish
+          or improve their online presence.
+        </p>
+      </div>
+
+      <div class="packages-grid">
+
+        <div class="package-card">
+          <span class="package-badge">STARTER PACKAGE</span>
+          <h3>Basic Business Website</h3>
+
+          <p class="package-description">
+            A simple and professional online presence for your business.
+          </p>
+
+          <div class="price">
+            ₦65,000 <small>/ starting price</small>
+          </div>
+
+          <ul class="package-list">
+            <li>One-page website</li>
+            <li>Mobile-friendly design</li>
+            <li>Business information and services</li>
+            <li>WhatsApp contact button</li>
+            <li>Contact and location section</li>
+            <li>Basic search engine setup</li>
+          </ul>
+
+          <a href="#contact" class="btn btn-outline"
+            data-service="Basic Business Website - ₦65,000">
+            Choose Basic
+          </a>
+        </div>
+
+        <div class="package-card featured">
+          <span class="package-badge">PREMIUM PACKAGE</span>
+          <h3>Premium Business Website</h3>
+
+          <p class="package-description">
+            A multi-page website for businesses that need more content.
+          </p>
+
+          <div class="price">
+            ₦150,000 <small>/ starting price</small>
+          </div>
+
+          <ul class="package-list">
+            <li>Multiple website pages</li>
+            <li>Professional custom design</li>
+            <li>Mobile-friendly layout</li>
+            <li>Services and portfolio pages</li>
+            <li>WhatsApp enquiry integration</li>
+            <li>Contact form and business details</li>
+            <li>Basic search engine setup</li>
+          </ul>
+
+          <a href="#contact" class="btn btn-primary"
+            data-service="Premium Business Website - ₦150,000">
+            Choose Premium
+          </a>
+        </div>
+
+      </div>
+
+      <p class="package-note">
+        Prices are starting estimates. Domain registration, hosting,
+        advanced features, online payments, and third-party services
+        may attract additional costs. A final quote will be provided
+        after discussing your requirements.
+      </p>
+
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="section about" id="about">
+    <div class="container about-grid">
+
+      <div class="about-panel">
+        <div class="big-mark">NC</div>
+        <h3>Technology with purpose.</h3>
+        <p>
+          Helping businesses present themselves professionally
+          through digital solutions and creative design.
+        </p>
+      </div>
+
+      <div class="about-text">
+        <span class="eyebrow">About NJIKE CRAFT TECH</span>
+        <h2>Your business deserves a professional digital presence.</h2>
+
+        <p>
+          NJIKE CRAFT TECH provides website development, website repair,
+          branding, graphic design, and signage services for businesses
+          and individuals.
+        </p>
+
+        <p>
+          Our goal is to help businesses communicate clearly,
+          showcase their products and services, and make it easier
+          for customers to reach them.
+        </p>
+
+        <div class="about-points">
+          <div class="about-point">✓ Professional designs</div>
+          <div class="about-point">✓ Mobile-first websites</div>
+          <div class="about-point">✓ Direct client support</div>
+          <div class="about-point">✓ Business-focused solutions</div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section contact" id="contact">
+    <div class="container">
+
+      <div class="section-heading">
+        <span class="eyebrow">Let's Work Together</span>
+        <h2>Tell us about your project</h2>
+        <p>
+          Have a business website, design, or repair project in mind?
+          Send us your details and let's discuss it.
+        </p>
+      </div>
+
+      <div class="contact-grid">
+
+        <div class="contact-info">
+          <h3>Contact NJIKE CRAFT TECH</h3>
+
+          <p>
+            We welcome enquiries from businesses, entrepreneurs,
+            shops, restaurants, fashion brands, and individuals.
+          </p>
+
+          <div class="contact-detail">
+            <small>WhatsApp / Phone</small>
+            <a href="https://wa.me/2349115653787"
+              target="_blank" rel="noopener">
+              +234 911 565 3787
+            </a>
+          </div>
+
+          <div class="contact-detail">
+            <small>Email</small>
+            <a href="mailto:Jonathanchinjike1@gmail.com">
+              Jonathanchinjike1@gmail.com
+            </a>
+          </div>
+
+          <div class="contact-detail">
+            <small>Service Area</small>
+            <a href="#contact">Aba, Abia State, Nigeria</a>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contactForm">
+          <h3>Send a project enquiry</h3>
+          <p class="form-intro">
+            Complete the form. Your enquiry will open in WhatsApp.
+          </p>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="clientName">Your Name *</label>
+              <input type="text" id="clientName"
+                placeholder="Enter your name" required>
+            </div>
+
+            <div class="form-group">
+              <label for="businessName">Business Name</label>
+              <input type="text" id="businessName"
+                placeholder="Your business">
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="service">Service Needed *</label>
+              <select id="service" required>
+                <option value="">Select a service</option>
+                <option>Website Development</option>
+                <option>Website Repair</option>
+                <option>Basic Business Website - ₦65,000</option>
+                <option>Premium Business Website - ₦150,000</option>
+                <option>Logo Design</option>
+                <option>Graphic Design</option>
+                <option>Acrylic Signage</option>
+                <option>Digital Consultation</option>
+                <option>Other</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="budget">Estimated Budget</label>
+              <select id="budget">
+                <option value="Not specified">Select budget</option>
+                <option>Below ₦50,000</option>
+                <option>₦50,000 - ₦100,000</option>
+                <option>₦100,000 - ₦200,000</option>
+                <option>₦200,000 and above</option>
+                <option>Need a quotation</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="projectMessage">Project Details *</label>
+            <textarea id="projectMessage"
+              placeholder="Tell us what you need..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary">
+            Send Enquiry on WhatsApp →
+          </button>
+
+          <p class="form-footnote">
+            WhatsApp will open with your enquiry ready to send.
+          </p>
+        </form>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-inner">
+      <div>
+        <span class="footer-brand">NJIKE CRAFT TECH</span>
+        <span> © <span id="year"></span> All rights reserved.</span>
+      </div>
+
+      <div class="footer-links">
+        <a href="#services">Services</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#packages">Packages</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a class="whatsapp-float"
+    href="https://wa.me/2349115653787"
+    target="_blank" rel="noopener"
+    aria-label="Chat with NJIKE CRAFT TECH on WhatsApp">
+    ☎
+  </a>
+
+  <script>
+    // Mobile navigation
+    const menuToggle = document.getElementById("menuToggle");
+    const navLinks = document.getElementById("navLinks");
+
+    menuToggle.addEventListener("click", function () {
+      const isOpen = navLinks.classList.toggle("open");
+
+      menuToggle.setAttribute("aria-expanded", isOpen);
+      menuToggle.textContent = isOpen ? "✕" : "☰";
+    });
+
+    // Close menu after selecting a link
+    document.querySelectorAll("#navLinks a").forEach(function (link) {
+      link.addEventListener("click", function () {
+        navLinks.classList.remove("open");
+        menuToggle.setAttribute("aria-expanded", "false");
+        menuToggle.textContent = "☰";
+      });
+    });
+
+    // Set current year
+    document.getElementById("year").textContent =
+      new Date().getFullYear();
+
+    // Preselect service when a service or package link is clicked
+    document.querySelectorAll("[data-service]").forEach(function (link) {
+      link.addEventListener("click", function () {
+        const service = link.getAttribute("data-service");
+        const serviceSelect = document.getElementById("service");
+
+        for (let i = 0; i < serviceSelect.options.length; i++) {
+          if (serviceSelect.options[i].text === service) {
+            serviceSelect.selectedIndex = i;
+            break;
+          }
+        }
+      });
+    });
+
+    // WhatsApp enquiry form
+    document.getElementById("contactForm").addEventListener("submit",
+      function (event) {
+        event.preventDefault();
+
+        const name = document.getElementById("clientName").value.trim();
+        const business = document.getElementById("businessName").value.trim();
+        const service = document.getElementById("service").value;
+        const budget = document.getElementById("budget").value;
+        const message = document.getElementById("projectMessage").value.trim();
+
+        if (!name || !service || !message) {
+          alert("Please complete the required fields.");
+          return;
+        }
+
+        const whatsappMessage =
+          "Hello NJIKE CRAFT TECH,%0A%0A" +
+          "I would like to make a project enquiry.%0A%0A" +
+          "Name: " + encodeURIComponent(name) + "%0A" +
+          "Business: " + encodeURIComponent(business || "Not provided") + "%0A" +
+          "Service: " + encodeURIComponent(service) + "%0A" +
+          "Budget: " + encodeURIComponent(budget) + "%0A" +
+          "Project details: " + encodeURIComponent(message);
+
+        const whatsappURL =
+          "https://wa.me/2349115653787?text=" + whatsappMessage;
+
+        window.open(whatsappURL, "_blank");
+      });
+  </script>
+
+</body>
+</html>
